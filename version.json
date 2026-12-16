@@ -1,6 +1,5 @@
 {
-  "version": "1.0.12",
-  "url": "https://github.com/trinterb/panda-release/raw/main/Panda.zip",
-  "notes": "自動發佈 1.0.12",
-  "url32": "https://github.com/trinterb/panda-release/raw/main/Panda32.zip"
+  "version": "1.0.13",
+  "url32": "https://github.com/trinterb/panda-release/raw/main/Panda32.zip",
+  "notes": "自動發佈 1.0.13"
 }
